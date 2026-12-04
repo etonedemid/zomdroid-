@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This fork is archived and no longer maintained. Use [udarmolota/zomdroid](https://github.com/udarmolota/zomdroid) instead.
+
 # Zomdroid-
 
 **Zomdroid-* is a launcher for [Project Zomboid](https://projectzomboid.com) on mobile Android devices.*
