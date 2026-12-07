@@ -50,10 +50,6 @@ This is an independent project, Donate if you wish!
 
 [Ko-fi](https://ko-fi.com/etonedemid)
 
-- USDT (TRC20): `TCJ4HMJF3JHQG66khYTj98Em7v74j3cry9`
-- Bitcoin: `bc1qaeypp2m5h74alrmhyu4zvzf3yyf58k6mcw7868`
-- Monero: `45npN9u6zMFE7xMxfszfWBX2jdDdtZaogcGex4s5D7QDNsGPtbXjtjtXpbx9cnxLaKXC1KzGgckN2fMwrYrw5yqPTG2KiPj`
-
 ## Feedback
 
 Please report issues or suggest features via GitHub Issues
